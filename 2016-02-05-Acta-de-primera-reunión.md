@@ -1,6 +1,6 @@
 # **Acta reunión 1**
 
-**Lista de participantes**
+****Lista de participantes****
 
 * Adrian
 * Daniel
