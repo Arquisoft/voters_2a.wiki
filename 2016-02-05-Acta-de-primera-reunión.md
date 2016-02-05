@@ -1,4 +1,4 @@
-**Acta reunión 1**
+# **Acta reunión 1**
 
 **Lista de participantes**
 
